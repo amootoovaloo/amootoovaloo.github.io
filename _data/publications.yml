@@ -161,9 +161,9 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2105.02256"
     - label: Code
-      url: "https://github.com/Harry45/emuPK"
+      url: "https://github.com/amootoovaloo/emupk"
     - label: Docs
-      url: "https://emupk.readthedocs.io/"
+      url: "https://amootoovaloo.github.io/emupk/"
   bibtex: |-
     @article{Mootoovaloo_2022,
       title = {Kernel-based emulator for the 3D matter power spectrum from CLASS},
