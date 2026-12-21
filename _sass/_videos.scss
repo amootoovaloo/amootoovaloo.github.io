@@ -1,0 +1,80 @@
+// YouTube page: one compact row per video, with a small slide thumbnail
+// beside the title and description. On phones the thumbnail goes on top.
+
+.prose .video-list {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+}
+
+.prose .video {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 20px;
+    align-items: center;
+    margin: 0;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+    &:last-child { border-bottom: 0; }
+
+    @media (max-width: 560px) { grid-template-columns: 1fr; gap: 12px; }
+}
+
+.video__thumb {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    transition: border-color .15s ease, box-shadow .15s ease;
+
+    &:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+}
+
+.prose .video__thumb img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+// Top-right corner, which the title slides leave empty.
+.video__play {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 21px;
+    border-radius: 6px;
+    background: #e02020;
+    color: #fff;
+    svg { width: 14px; height: 14px; }
+}
+
+.prose .video__title {
+    margin: 0 0 .3rem;
+    font-size: 1.05rem;
+    line-height: 1.35;
+    a { color: var(--text); text-decoration: none; }
+    a:hover { color: var(--accent); }
+}
+
+.prose .video__text {
+    margin: 0 0 .4rem;
+    color: var(--text-2);
+    font-size: .93rem;
+    line-height: 1.55;
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+}
+
+.prose .video__meta {
+    margin: 0;
+    color: var(--muted);
+    font-size: .85rem;
+}

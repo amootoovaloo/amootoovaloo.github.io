@@ -9,6 +9,9 @@
 - title: "Blog"
   href: "/blog/"
 
+- title: "YouTube"
+  href: "/youtube/"
+
 - title: "More"
   href: "/more/"
   children:

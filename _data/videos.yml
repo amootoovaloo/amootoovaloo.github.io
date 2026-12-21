@@ -1,0 +1,15 @@
+# Videos on the YouTube page, grouped into sections (one per series).
+# Sections appear in the order below; list the newest video first in each.
+# Each video: id (the part after youtu.be/), label, title, thumbnail,
+# description (one or two sentences), and optional links.
+
+- section: "AI for Science"
+  videos:
+    - id: rhSRSB6hxq0
+      label: "Episode 01"
+      title: "Neural Networks as Differential Equation Solvers"
+      thumbnail: "/images/youtube/01-ode-pde-solvers.png"
+      description: "How a tiny neural network can solve differential equations: the classic method of Lagaris, Likas and Fotiadis, explained and coded."
+      links:
+        - label: Paper
+          url: "https://arxiv.org/abs/physics/9705023"
