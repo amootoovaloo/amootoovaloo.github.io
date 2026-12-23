@@ -6,10 +6,8 @@ date:   2020-03-10 15:30:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Research
+  - Machine Learning
 excerpt:
 extra_css: |
   table {width: 30%;}

@@ -6,10 +6,7 @@ date:   2019-04-01 06:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Workshop and Conference
-tags:
-  - 
-  -
+  - Conference
 excerpt:
 description: "Andrew Ng at Imperial on narrow AI, small data, jobs and education."
 ---

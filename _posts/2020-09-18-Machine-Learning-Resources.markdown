@@ -6,10 +6,7 @@ date:   2020-09-18 08:16:00
 author: A. Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Machine Learning
 excerpt:
 description: "Curated courses and lectures on machine learning and deep learning."
 ---

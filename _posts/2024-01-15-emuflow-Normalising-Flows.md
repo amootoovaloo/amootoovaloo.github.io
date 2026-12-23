@@ -6,10 +6,8 @@ date:   2024-01-15 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  -
-  -
+  - Research
+  - Machine Learning
 excerpt:
 description: "Fast joint analyses with normalising flows."
 ---

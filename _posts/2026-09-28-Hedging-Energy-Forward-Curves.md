@@ -6,10 +6,7 @@ date:   2026-09-28 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  -
-  -
+  - Quantitative Finance
 excerpt:
 description: "Deciding how much to hedge, and shaping forward curves."
 ---

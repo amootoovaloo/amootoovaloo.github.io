@@ -26,6 +26,17 @@
     flex-wrap: wrap;
     gap: 6px;
     margin-top: 12px;
+
+    // one row on phones, swiped sideways, rather than two
+    @include mobile {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        margin-right: calc(-1 * var(--gutter));
+        padding-right: var(--gutter);
+        &::-webkit-scrollbar { display: none; }
+        .filter-chip { flex: none; }
+    }
 }
 
 .filter-chip {

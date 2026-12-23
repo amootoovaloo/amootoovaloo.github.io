@@ -6,10 +6,7 @@ date:   2018-10-30 20:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Workshop and Conference 
-tags:
-  - 
-  -
+  - Conference
 excerpt:
 description: "Bayesian and machine learning methods for the next decade of cosmology."
 ---

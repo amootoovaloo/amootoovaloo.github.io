@@ -6,10 +6,7 @@ date:   2016-10-28 08:26:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Machine Learning
 excerpt:
 description: "Three ways to sample any distribution, from SciPy to interpolation."
 ---

@@ -6,10 +6,7 @@ date:   2018-02-27 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Workshop and Conference 
-tags:
-  - 
-  -
+  - Conference
 excerpt:
 description: "Ten intensive days of machine learning, from k-NN to GANs."
 ---

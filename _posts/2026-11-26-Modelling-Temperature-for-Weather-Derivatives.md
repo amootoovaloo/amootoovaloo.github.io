@@ -6,10 +6,8 @@ date:   2026-11-26 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  -
-  -
+  - Quantitative Finance
+  - Machine Learning
 excerpt:
 description: "A seasonal model of London temperature, its forecasts and the prices of temperature futures."
 ---

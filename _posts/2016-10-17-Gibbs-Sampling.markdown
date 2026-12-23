@@ -6,10 +6,7 @@ date:   2016-10-17 12:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Machine Learning
 excerpt:
 description: "The Gibbs sampler, with a worked Bayesian regression example in Python."
 ---

@@ -1,0 +1,11 @@
+{%- comment -%}One line per post: date, title and reading time; the description is in the tooltip and in
+the text the search reads.
+The whole line is the link. Filter tags and text as in post-item.html.{%- endcomment -%}
+{%- assign p = include.post -%}
+<li data-filter-item data-filter-tags="{% for c in p.categories %}{{ c | slugify }} {% endfor %}" data-filter-text="{{ p.categories | join: ' ' | escape }}">
+  <a class="prow-post" href="{{ p.url | prepend: site.baseurl }}" title="{{ p.title | escape }}{% if p.description %}: {{ p.description | escape }}{% endif %}">
+    <time class="prow-post__date" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: "%b %Y" }}</time>
+    <span class="prow-post__text"><span class="prow-post__title">{{ p.title }}</span>{% if p.description %}<span class="prow-post__desc">{{ p.description }}</span>{% endif %}</span>
+    <span class="prow-post__time">{% include reading-time.html content=p.content short=true %}</span>
+  </a>
+</li>

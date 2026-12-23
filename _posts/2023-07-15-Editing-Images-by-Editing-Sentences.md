@@ -6,10 +6,8 @@ date:   2023-07-15 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  -
-  -
+  - Research
+  - Machine Learning
 excerpt:
 description: "Changing one word in a caption to edit an image with a diffusion model."
 ---

@@ -1,6 +1,9 @@
-# Libraries shown as cards on the publications page (and as an icon beside their paper).
+# Libraries shown on the Software page (and as an icon beside their paper on the Publications page).
 - name: emuflow
   logo: /images/software/emuflow.png
+  preview: /images/software/emuflow-flow1d.webp
+  preview_alt: A normalising flow learning a mixture of two Gaussians, starting from a normal distribution
+  details: Seventeen trained flows of Planck, DES, KiDS-1000, ACT and SDSS, written in JAX and usable from NumPy or inside NUTS.
   tagline: Normalising flows of published posteriors, to combine experiments in seconds.
   accent: "linear-gradient(90deg, #9a8cff, #3ed6c3, #f4b860)"
   links:
@@ -12,6 +15,9 @@
       url: "https://arxiv.org/abs/2409.01407"
 - name: emupk
   logo: /images/software/emupk.svg
+  preview: /images/software/emupk-anim.webp
+  preview_alt: The matter power spectrum from emupk and from CLASS, as the cosmological parameters change
+  details: Gaussian Processes trained on CLASS, for redshifts from 0 to 5; the median difference from CLASS is 0.003%.
   tagline: Emulator of the 3D matter power spectrum and weak lensing, with errors and derivatives.
   accent: "linear-gradient(90deg, #1f5eb8, #6aa7ff)"
   links:

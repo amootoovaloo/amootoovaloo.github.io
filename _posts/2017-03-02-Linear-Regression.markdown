@@ -6,10 +6,7 @@ date:   2017-03-02 06:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Machine Learning
 excerpt:
 extra_css: |
   table {width: auto;}

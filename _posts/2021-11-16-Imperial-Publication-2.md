@@ -6,10 +6,8 @@ date:   2021-11-16 07:11:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Research
+  - Machine Learning
 excerpt:
 description: "A Gaussian Process emulator for the power spectrum and its gradients."
 ---

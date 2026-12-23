@@ -6,10 +6,7 @@ date:   2016-10-10 12:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Workshop and Conference
-tags:
-  - 
-  -
+  - Conference
 excerpt:
 extra_css: |
   blockquote {

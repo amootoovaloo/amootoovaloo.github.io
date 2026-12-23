@@ -7,9 +7,6 @@ author: A.Mootoovaloo
 permalink:
 categories:
   - Research
-tags:
-  - 
-  -
 excerpt:
 description: "What X-ray cavities in galaxy clusters reveal about AGN feedback."
 ---

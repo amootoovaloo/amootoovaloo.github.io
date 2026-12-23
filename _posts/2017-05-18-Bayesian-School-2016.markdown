@@ -6,10 +6,7 @@ date:   2017-05-18 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Workshop and Conference 
-tags:
-  - 
-  -
+  - Conference
 excerpt:
 description: "Highlights from the 2016 Bayesian School: KL divergence and BHMs."
 ---

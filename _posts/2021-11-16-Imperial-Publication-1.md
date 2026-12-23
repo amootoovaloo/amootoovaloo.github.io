@@ -6,10 +6,8 @@ date:   2021-11-16 07:11:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Research
+  - Machine Learning
 excerpt:
 description: "Compressing weak lensing data with MOPED and emulating it with GPs."
 ---

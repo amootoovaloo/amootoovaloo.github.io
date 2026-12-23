@@ -6,10 +6,7 @@ date:   2016-10-08 12:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Machine Learning
 excerpt:
 description: "How Gaussian Processes do regression, with and without noise."
 ---

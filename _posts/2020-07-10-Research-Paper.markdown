@@ -6,10 +6,7 @@ date:   2020-07-10 18:08:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Research
 excerpt:
 description: "The steps I follow to take a research idea to a first-author paper."
 ---

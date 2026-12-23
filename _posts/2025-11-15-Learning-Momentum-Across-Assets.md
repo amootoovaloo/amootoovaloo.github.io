@@ -6,10 +6,8 @@ date:   2025-11-15 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  -
-  -
+  - Quantitative Finance
+  - Machine Learning
 excerpt:
 description: "Momentum strategies, turnover control and honest backtesting."
 ---

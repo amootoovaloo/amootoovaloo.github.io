@@ -6,10 +6,7 @@ date:   2020-07-10 22:04:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  - 
-  -
+  - Conference
 excerpt:
 description: "Highlights from ICLR, ICML, MLSS, OxML and GPSS, all online in 2020."
 ---

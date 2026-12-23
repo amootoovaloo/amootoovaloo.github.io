@@ -6,10 +6,7 @@ date:   2024-06-08 08:00:00
 author: A.Mootoovaloo
 permalink:
 categories:
-  - Machine Learning and Statistics
-tags:
-  -
-  -
+  - Machine Learning
 excerpt:
 description: "Running AI on phones and edge devices: compilation and quantisation."
 ---
