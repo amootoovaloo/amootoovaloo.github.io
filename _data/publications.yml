@@ -27,6 +27,7 @@
 
 - title: |-
     emuflow: Normalising Flows for Joint Cosmological Analysis
+  software: emuflow
   authors: |-
     <strong class="me">A. Mootoovaloo</strong>, C. García-García, D. Alonso, J. Ruiz-Zapatero
   venue: "MNRAS · NeurIPS 2024"
@@ -156,6 +157,7 @@
 
 - title: |-
     Kernel-Based Emulator for the 3D Matter Power Spectrum from CLASS
+  software: emupk
   authors: |-
     <strong class="me">A. Mootoovaloo</strong>, A. Jaffe, A. Heavens, F. Leclercq
   venue: "Astronomy and Computing"

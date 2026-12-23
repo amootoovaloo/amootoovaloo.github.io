@@ -1,0 +1,27 @@
+{% assign pub = include.pub %}
+{%- comment -%}One line per publication (year, title, venue), opening on click to the authors,
+links, BibTeX and abstract. Filter tags as in publication.html.{%- endcomment -%}
+{%- capture pub_tags -%}{% if pub.selected %}selected {% endif %}{% assign venues = pub.venue | split: " · " %}{% for v in venues %}{% if v contains "Preprint" %}preprint {% elsif v contains "NeurIPS" or v contains "ICLR" or v contains "ICML" %}workshop {% else %}journal {% endif %}{% endfor %}{%- endcapture -%}
+{%- assign lib = site.data.software | where: "name", pub.software | first -%}
+<li class="pub prow{% if pub.selected %} pub--selected{% endif %}" data-filter-item data-filter-tags="{{ pub_tags | strip }}">
+  <details>
+    <summary class="prow__line">
+      <span class="prow__year">{{ pub.year }}</span>
+      <span class="prow__title" title="{{ pub.title | strip_html | strip }}">{% if pub.selected %}<span class="pub__star" title="Selected publication" aria-label="Selected publication">&#9733;</span> {% endif %}{% if lib %}<img class="pub__lib" src="{{ lib.logo | relative_url }}" alt="" width="18" height="18">{% endif %}{{ pub.title }}</span>
+      {%- assign venues = pub.venue | split: " · " -%}{%- assign short = venues | first | strip | replace: "The Open Journal of Astrophysics", "OJAp" | replace: "Astronomy and Computing", "A&amp;C" | replace: "Physical Review Letters", "PRL" -%}{%- if short contains "NeurIPS" or short contains "ICLR" or short contains "ICML" -%}{%- assign short = short | split: " " | first -%}{%- endif -%}
+      <span class="prow__venue"><span class="tag" title="{{ venues | first | strip }}">{{ short }}</span></span>
+      <span class="prow__chevron" aria-hidden="true"></span>
+    </summary>
+    <div class="prow__body">
+      <p class="pub__authors">{{ pub.authors }}</p>
+      <div class="pub__meta">
+        {% assign venues = pub.venue | split: " · " %}{% for v in venues %}<span class="tag">{{ v | strip }}</span>{% endfor %}<span class="pub__sep" aria-hidden="true"></span>
+        {% for link in pub.links %}<a class="pill pill--sm" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+        {% if pub.bibtex %}<button class="pill pill--sm pill--button" type="button" data-copy-bibtex>BibTeX</button>{% endif %}
+        {% if pub.abstract %}<button class="pill pill--sm pill--button pub__toggle" type="button" aria-expanded="false" data-toggle-abstract>Abstract</button>{% endif %}
+      </div>
+      {% if pub.bibtex %}<pre class="pub__bibtex" hidden>{{ pub.bibtex | escape }}</pre>{% endif %}
+      {% if pub.abstract %}<div class="pub__abstract" hidden>{{ pub.abstract }}</div>{% endif %}
+    </div>
+  </details>
+</li>

@@ -1,0 +1,23 @@
+# Libraries shown as cards on the publications page (and as an icon beside their paper).
+- name: emuflow
+  logo: /images/software/emuflow.png
+  tagline: Normalising flows of published posteriors, to combine experiments in seconds.
+  accent: "linear-gradient(90deg, #9a8cff, #3ed6c3, #f4b860)"
+  links:
+    - label: Code
+      url: "https://github.com/amootoovaloo/emuflow"
+    - label: Docs
+      url: "https://amootoovaloo.github.io/emuflow/"
+    - label: Paper
+      url: "https://arxiv.org/abs/2409.01407"
+- name: emupk
+  logo: /images/software/emupk.svg
+  tagline: Emulator of the 3D matter power spectrum and weak lensing, with errors and derivatives.
+  accent: "linear-gradient(90deg, #1f5eb8, #6aa7ff)"
+  links:
+    - label: Code
+      url: "https://github.com/amootoovaloo/emupk"
+    - label: Docs
+      url: "https://amootoovaloo.github.io/emupk/"
+    - label: Paper
+      url: "https://arxiv.org/abs/2105.02256"

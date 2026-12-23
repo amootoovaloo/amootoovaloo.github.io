@@ -1,0 +1,9 @@
+{% assign lib = include.lib %}
+<article class="soft" style="--soft-accent: {{ lib.accent }}">
+  <div class="soft__head">
+    <img class="soft__logo" src="{{ lib.logo | relative_url }}" alt="{{ lib.name }} logo" width="40" height="40">
+    <h3 class="soft__name"><a href="{{ lib.links[1].url }}">{{ lib.name }}</a></h3>
+  </div>
+  <p class="soft__tagline">{{ lib.tagline }}</p>
+  <div class="soft__links">{% for link in lib.links %}<a class="pill pill--sm" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</div>
+</article>

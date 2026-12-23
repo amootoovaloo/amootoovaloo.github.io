@@ -400,6 +400,18 @@ function copyWithFeedback(text, el, label) {
   });
 })();
 
+// "Abstract" buttons on publications: show or hide the abstract below the entry.
+(function () {
+  document.querySelectorAll('[data-toggle-abstract]').forEach(function (button) {
+    var box = button.closest('.pub').querySelector('.pub__abstract');
+    if (!box) return;
+    button.addEventListener('click', function () {
+      box.hidden = !box.hidden;
+      button.setAttribute('aria-expanded', String(!box.hidden));
+    });
+  });
+})();
+
 // Footer "Copy" button beside the email address (shown only where copying
 // is available; the address itself stays a mailto link).
 (function () {
