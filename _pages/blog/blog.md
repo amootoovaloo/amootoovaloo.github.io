@@ -1,5 +1,6 @@
 ---
 layout: page
+wide: true   # lists are scanned, not read: the width of the header
 title: Blog
 lead: Writing on research, mathematics, machine learning and statistics.
 permalink: /blog/

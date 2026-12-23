@@ -1,5 +1,6 @@
 ---
 layout: page
+wide: true   # lists are scanned, not read: the width of the header
 mathjax: true
 title: Publications
 permalink: /publications/

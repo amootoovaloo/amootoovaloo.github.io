@@ -1,5 +1,6 @@
 ---
 layout: page
+wide: true   # lists are scanned, not read: the width of the header
 title: Software
 lead: Open-source libraries from his research, with documentation and tutorials.
 permalink: /software/

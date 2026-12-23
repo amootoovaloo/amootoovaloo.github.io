@@ -441,16 +441,18 @@
     color: var(--text-2);
     font-size: .9rem;
     line-height: 1.5;
-    text-align: left;
-    hyphens: manual;
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 }
 .prose .soft__details {
     margin: 0 0 .9em;
     color: var(--muted);
     font-size: .85rem;
     line-height: 1.5;
-    text-align: left;
-    hyphens: manual;
+    text-align: justify;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 }
 .soft__links { display: flex; flex-wrap: wrap; gap: 6px; }
 

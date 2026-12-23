@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<div class="container container--prose">
+<div class="container{% unless page.wide %} container--prose{% endunless %}">
   {% if page.title %}
   <header class="page-header">
     <h1>{{ page.title }}</h1>
