@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{%- assign video_url = "https://youtu.be/" | append: page.youtube_id %}
+<div class="container">
+  <header class="page-header">
+    <p class="video-page__back"><a href="{{ '/youtube/' | relative_url }}">← All videos</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="page-lead">{{ page.section }} · {{ page.label }}</p>
+  </header>
+
+  <article class="prose video-page">
+    <div class="video-embed">
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id }}?rel=0"
+              title="{{ page.title | escape }}" loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="video-page__text">
+      {{ content }}
+    </div>
+
+    <div class="soft__links">
+      <a class="pill pill--sm" href="{{ video_url }}">Watch on YouTube</a>
+      {%- for link in page.links %}<a class="pill pill--sm" href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+    </div>
+  </article>
+</div>

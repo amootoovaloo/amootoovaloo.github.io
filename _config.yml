@@ -43,3 +43,14 @@ exclude:
   - Gemfile.lock
   - node_modules/
   - vendor/
+
+# One file per YouTube video in _videos/; each gets its own page at
+# /youtube/<file name>/ with the embedded video, and a card on /youtube/.
+collections:
+  videos:
+    output: true
+    permalink: /youtube/:name/
+
+defaults:
+  - scope: { path: "", type: videos }
+    values: { layout: video }

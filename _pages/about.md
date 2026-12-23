@@ -1,5 +1,6 @@
 ---
 layout: page
+wide: true   # the width of the header, like Publications
 title: About
 permalink: /about/
 ---
