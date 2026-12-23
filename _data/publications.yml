@@ -33,6 +33,10 @@
   links:
     - label: arXiv
       url: "https://arxiv.org/abs/2409.01407"
+    - label: Code
+      url: "https://github.com/amootoovaloo/emuflow"
+    - label: Docs
+      url: "https://amootoovaloo.github.io/emuflow/"
   bibtex: |-
     @misc{mootoovaloo2024mathttemuflownormalisingflowsjoint,
           title={$\mathtt{emuflow}$: Normalising Flows for Joint Cosmological Analysis}, 

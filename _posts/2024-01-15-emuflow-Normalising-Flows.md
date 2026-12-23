@@ -47,6 +47,18 @@ $$
 
 <h2>A zoo of pre-trained flows</h2>
 
-<p align="justify">We also trained flows on public chains from Planck 2018, DES Y3, KiDS-1000, ACT DR4 and SDSS, and released them with the <a href="https://github.com/Harry45/emuflow/">code</a>. Adding a new experiment or extending the cosmological model only needs its MCMC samples and a few minutes of training.</p>
+<p align="justify">We also trained flows on public chains from Planck 2018, DES Y3, KiDS-1000, ACT DR4 and SDSS, and released them with the <a href="https://github.com/amootoovaloo/emuflow">code</a>. Adding a new experiment or extending the cosmological model only needs its MCMC samples and a few minutes of training.</p>
 
 <p align="justify">One caveat: the combination rule assumes independent datasets and uninformative priors on $\boldsymbol{\theta}$ in each original analysis. A chain that already includes another experiment as a prior would count that information twice.</p>
+
+<h2 id="extension">Extension</h2>
+
+<p align="justify">I have since rewritten <a href="https://github.com/amootoovaloo/emuflow">the code</a>. The method is the same as in the paper: each flow whitens the five cosmological parameters, $\sigma_8$, $\Omega_c$, $\Omega_b$, $h$ and $n_s$, and passes them through three affine autoregressive layers. Training still uses PyTorch, but a trained flow is now a NumPy file of about 20 kB, so using one needs neither PyTorch nor a GPU. The package comes with 17 flows, each checked against its chain: the medians agree within $0.04\sigma$, and the 68% intervals within 4%.</p>
+
+<p align="justify">The joint posterior of independent experiments now takes a few seconds, sampled with emcee, and the shared prior is divided out exactly. Each flow also gives its exact gradient and has a JAX version, so it can act as a prior inside a gradient-based sampler such as NUTS.</p>
+
+<p align="justify">As a test, I wrote the DES Y1 3×2pt likelihood in JAX, with jax-cosmo, and sampled it with NUTS, alone and with the Planck flow in place of the Planck likelihood. Alone, it agrees with the chain of the paper within $0.04\sigma$. With the Planck flow, it agrees with the product of the DES Y1 and Planck flows, to the same level.</p>
+
+{% include image.html url="/images/blog/emuflow/des-y1-planck.webp" caption="Dashed: the DES Y1 likelihood with the Planck flow, sampled with NUTS. Orange: the product of the DES Y1 and Planck flows. Blue: the Planck flow alone." width=700 align="center" %}
+
+<p align="justify">The <a href="https://amootoovaloo.github.io/emuflow/">documentation</a> has tutorials on using a flow, combining experiments, using a flow as a prior and training your own. Its home page has an interactive figure where you can combine the experiments yourself.</p>
