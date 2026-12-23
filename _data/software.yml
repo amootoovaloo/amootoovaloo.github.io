@@ -27,3 +27,17 @@
       url: "https://amootoovaloo.github.io/emupk/"
     - label: Paper
       url: "https://arxiv.org/abs/2105.02256"
+- name: emumoped
+  logo: /images/software/emumoped.png
+  preview: /images/software/emumoped-anim.webp
+  preview_alt: Noisy data compressed to one number per parameter, a Gaussian Process learning a curve from a few runs, and the posterior of the emulator matching that of the exact model
+  details: Two complete examples, JLA supernovae and KiDS-450 weak lensing; the emulator is checked against the exact model by importance sampling, with the Bayesian evidence from the chains.
+  tagline: Gaussian Process emulators of MOPED-compressed data, for fast parameter inference.
+  accent: "linear-gradient(90deg, #0f9d8a, #f2a541, #d1495b)"
+  links:
+    - label: Code
+      url: "https://github.com/amootoovaloo/emumoped"
+    - label: Docs
+      url: "https://amootoovaloo.github.io/emumoped/"
+    - label: Paper
+      url: "https://arxiv.org/abs/2005.06551"

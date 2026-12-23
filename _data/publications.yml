@@ -209,6 +209,7 @@
 
 - title: |-
     Parameter Inference for Weak Lensing using Gaussian Processes and MOPED
+  software: emumoped
   authors: |-
     <strong class="me">A. Mootoovaloo</strong>, A. Heavens, A. Jaffe, F. Leclercq
   venue: "MNRAS"
@@ -218,7 +219,7 @@
     - label: arXiv
       url: "https://arxiv.org/abs/2005.06551"
     - label: Code
-      url: "https://github.com/Harry45/gp_emulator"
+      url: "https://github.com/amootoovaloo/emumoped"
   bibtex: |-
     @article{Mootoovaloo_2020,
       title = {Parameter inference for weak lensing using Gaussian Processes and MOPED},
@@ -252,7 +253,7 @@
     - label: PDF
       url: "https://drive.google.com/file/d/1p9EY869IWnQhV2bAC9XQg1Q_HK_7z4VY/view"
     - label: Code
-      url: "https://github.com/Harry45/gp_emulator"
+      url: "https://github.com/amootoovaloo/emumoped"
   year: 2020
   abstract: |-
     In this paper, we propose a Gaussian Process (GP) emulator for tomographic weak lensing band power spectra, which speeds up cosmological parameter inference by a factor of $\sim$ 12 − 30 when applied to the KiDS-450 data. The emulator is built upon 8 parameters (6 cosmological and 2 systematic) using 1000 Latin Hypercube training samples. Since the prediction from the emulator is Gaussian distributed, we can also include the theoretical uncertainty in the likelihood function using the predictive uncertainty to marginalise over the latent function. Including the GP uncertainty is more demanding since it requires an $\mathcal{O}(N^{2})$ operation, for train each band power at every step in the MCMC compared to $\mathcal{O}(N_{\textrm{train}})$ for the mean alone, where $N_{\textrm{train}}$ is the number of training points in the emulator. If we use the exact solver, that is CLASS, each likelihood computation takes ∼ 0.65 seconds while each likelihood evaluation with the mean and uncertainty of the GP is $\sim$ 0.03 and $\sim$ 0.09 seconds respectively. The algorithm can be sped further when using MOPED compression algorithm which eliminates the $\mathcal{O}(N^{3})$ cost in the likelihood evaluation, where $N$ is the number of data points. Finally, with the emulator, it is realistic to drop the Limber approximation and train on the very slow but accurate full integrals.
