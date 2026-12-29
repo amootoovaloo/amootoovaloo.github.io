@@ -1,4 +1,16 @@
 # Libraries shown on the Software page (and as an icon beside their paper on the Publications page).
+- name: boltzemu
+  logo: /images/software/boltzemu.png
+  preview: /images/software/boltzemu-anim.webp
+  preview_alt: The cosmic web forming in a particle-mesh simulation started from boltzemu's linear power spectrum, from redshift 12 to today
+  details: The linear matter power spectrum within 0.01–0.1% of CLASS up to z = 10, and 100 to 300 times faster; distances, halofit, angular spectra and covariances with CCL's names, and exact derivatives in every parameter.
+  tagline: Differentiable cosmology in JAX, with neural emulators of CLASS and the Core Cosmology Library built on them.
+  accent: "linear-gradient(90deg, #24308f, #8c9eff, #f07a28)"
+  links:
+    - label: Code
+      url: "https://github.com/amootoovaloo/boltzemu"
+    - label: Docs
+      url: "https://amootoovaloo.github.io/boltzemu/"
 - name: emuflow
   logo: /images/software/emuflow.png
   preview: /images/software/emuflow-flow1d.webp
