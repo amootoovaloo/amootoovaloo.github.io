@@ -1,6 +1,7 @@
 # Once a month (and on demand), check every link to another site: papers, slides,
 # videos, people. It deploys nothing; GitHub emails you when it fails. Sites that
-# refuse robots (403, 429, 999) are not counted as broken.
+# refuse robots (403, 415, 429, 999) are not counted as broken, nor NED, which
+# does not answer GitHub's machines (it works from a browser).
 name: Check external links
 
 on:
@@ -26,6 +27,6 @@ jobs:
       - name: Check external links
         run: >-
           bundle exec htmlproofer ./_site --no-enforce-https --checks Links
-          --ignore-status-codes "403,429,999"
-          --ignore-urls '/fonts\.(googleapis|gstatic)\.com/,/amootoovaloo\.github\.io/'
+          --ignore-status-codes "403,415,429,999"
+          --ignore-urls '/fonts\.(googleapis|gstatic)\.com/,/amootoovaloo\.github\.io/,/ned\.ipac\.caltech\.edu/'
           --typhoeus '{"timeout":30,"followlocation":true}' --hydra '{"max_concurrency":8}'
