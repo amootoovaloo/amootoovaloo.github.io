@@ -1,0 +1,23 @@
+# Education, newest first: the About page, and the degrees in the CVs
+# (amprofile reads this file). details is HTML, shown on the site only.
+
+- degree: "PhD in Physics"
+  institution: "Imperial College London"
+  place: "London"
+  start: 2017
+  end: 2021
+  details: 'Weak lensing, data compression and Gaussian processes, at the Imperial Centre for Inference and Cosmology (<a href="https://www.imperial.ac.uk/astrophysics/centre-for-inference-and-cosmology/">ICIC</a>). Supervised by Alan Heavens, Andrew Jaffe and Florent Leclercq.'
+
+- degree: "MSc in Astrophysics and Space Science"
+  institution: "University of Cape Town"
+  place: "Cape Town"
+  start: 2015
+  end: 2016
+  details: 'Research project on Bayesian statistics and radio astronomy at <a href="https://aims.ac.za/">AIMS</a>, through <a href="https://www.star.ac.za/">NASSP</a>.'
+
+- degree: "BSc (Hons) Physics with Computing"
+  institution: "University of Mauritius"
+  place: "Mauritius"
+  start: 2011
+  end: 2014
+  details: 'Final-year project on X-ray cavities (<a href="/blog/2016/10/A-Brief-Overview-Of-My-Undergraduate-Project">project overview</a>).'

@@ -1,0 +1,65 @@
+# Professional experience, newest first: the About page's timeline, and the
+# source of the job titles and dates in the CVs (amprofile reads this file).
+# Each role: id (a short name the CVs use), title, org, url (optional), place,
+# start, end ("present" for the current role) and summary (one line, on the site).
+
+- id: fuse
+  title: "Quantitative Researcher"
+  org: "Fuse Energy"
+  url: "https://www.fuseenergy.com/"
+  place: "London"
+  start: "Nov 2025"
+  end: "present"
+  summary: "Build commodity hedging models, validated with a robust backtesting framework."
+
+- id: qrt
+  title: "Quantitative Researcher (Intern)"
+  org: "Qube Research & Technologies"
+  url: "https://www.qube-rt.com/"
+  place: "London"
+  start: "May 2025"
+  end: "Oct 2025"
+  summary: "Built a deep learning pipeline for hidden-signal detection with turnover control."
+
+- id: oxford-fellow
+  title: "LSSTC Research Fellow"
+  org: "University of Oxford"
+  url: "https://www.ox.ac.uk/"
+  place: "Oxford"
+  start: "Sep 2022"
+  end: "Apr 2025"
+  summary: "Developed probabilistic ML for fast inference and supervised 4 summer interns."
+
+- id: huawei
+  title: "Research Scientist (Intern)"
+  org: "Huawei Research & Development"
+  url: "https://www.huawei.com/uk/"
+  place: "London"
+  start: "Oct 2022"
+  end: "Apr 2023"
+  summary: "Researched interactive AI and built an API for diffusion-based image editing."
+
+- id: oxford-postdoc
+  title: "Postdoctoral Researcher"
+  org: "University of Oxford"
+  url: "https://www.ox.ac.uk/"
+  place: "Oxford"
+  start: "Dec 2021"
+  end: "Aug 2022"
+  summary: "Applied machine learning to find unusual astronomical objects."
+
+- id: metrixs
+  title: "Data Scientist"
+  org: "Metrixs"
+  place: "London"
+  start: "Oct 2021"
+  end: "Jul 2022"
+  summary: "Built machine learning models for consumer and psychometric data."
+
+- id: arcturus
+  title: "Data Scientist"
+  org: "Arcturus"
+  place: "London"
+  start: "Jul 2019"
+  end: "Aug 2020"
+  summary: "Built a company-rating methodology, plus NLP and geospatial data tools."

@@ -1,0 +1,15 @@
+# Skills: the About page, and the skills in the CVs (amprofile reads this
+# file; each CV chooses the order of the areas).
+
+- id: quant
+  area: "Quantitative research"
+  items: "Commodity hedging, Monte Carlo simulation of prices, forward curves, backtesting, turnover control."
+- id: ml
+  area: "Machine learning"
+  items: "Deep learning, normalising flows, Gaussian processes, diffusion models, emulation of expensive simulations."
+- id: stats
+  area: "Statistics"
+  items: "Bayesian inference, MCMC and gradient-based sampling, model selection, uncertainty quantification."
+- id: tools
+  area: "Tools"
+  items: "Python, SQL, PyTorch, JAX, NumPy, SciPy, pandas, Git, AWS, Linux."
