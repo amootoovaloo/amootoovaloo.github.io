@@ -6,6 +6,3 @@ _site/
 
 # macOS
 .DS_Store
-
-# Files no longer used by the site, kept locally for reference
-old/
