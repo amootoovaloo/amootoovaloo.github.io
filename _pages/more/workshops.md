@@ -80,7 +80,7 @@ extra_css: |
 
 {% include image.html url="/images/workshops/europe/geneva.webp" caption="Geneva, Switzerland" width=400 align="right" %}
 
-<p align="justify">In 2015 and 2016, he visited <a href="https://cosmology.unige.ch/users/martin-kunz">Prof. Martin Kunz</a> at the University of Geneva. Martin co-supervised his Master's research project, on radio astronomy and Bayesian statistics, together with Prof. Bruce Bassett at AIMS in Cape Town.</p>
+<p align="justify">In 2015 and 2016, he visited Prof. Martin Kunz at the University of Geneva. Martin co-supervised his Master's research project, on radio astronomy and Bayesian statistics, together with Prof. Bruce Bassett at AIMS in Cape Town.</p>
 
 <p align="justify">The visits were used to advance their joint research. In 2015, at the start of the project, they were still working out why the MCMC analysis was failing in one particular case; by 2016, they were writing the paper together.</p>
 
