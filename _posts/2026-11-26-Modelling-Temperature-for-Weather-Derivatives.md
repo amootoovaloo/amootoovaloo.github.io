@@ -12,7 +12,7 @@ excerpt:
 description: "A seasonal model of London temperature, its forecasts and the prices of temperature futures."
 ---
 
-<p align="justify">Many businesses depend on the weather. An energy supplier sells more gas in a cold winter, and a drinks company sells more in a warm summer. Weather derivatives let them protect themselves against this, through contracts whose payoff depends on temperature rather than on the price of anything traded. To price such a contract, we first need a model of how temperature behaves from day to day. In this post, we describe a model we built following the paper <a href="https://doi.org/10.1080/14697680601155334">The volatility of temperature and pricing of weather derivatives</a> by Benth and Šaltytė Benth, fitted to ten years of daily temperature in London. The <a href="https://github.com/Harry45/tempmodel">code</a> is on GitHub.</p>
+<p align="justify">Many businesses depend on the weather. An energy supplier sells more gas in a cold winter, and a drinks company sells more in a warm summer. Weather derivatives let them protect themselves against this, through contracts whose payoff depends on temperature rather than on the price of anything traded. To price such a contract, we first need a model of how temperature behaves from day to day. In this post, we describe a model we built following the paper <a href="https://doi.org/10.1080/14697680601155334">The volatility of temperature and pricing of weather derivatives</a> by Benth and Šaltytė Benth, fitted to ten years of daily temperature in London. The <a href="https://github.com/amootoovaloo/tempmodel">code</a> is on GitHub.</p>
 
 <!--more-->
 
